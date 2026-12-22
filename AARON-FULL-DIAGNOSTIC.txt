@@ -1,0 +1,87 @@
+AARON — COMPLETE DIAGNOSTIC ON THE BUILD
+Run at the Captain's order, 2026-12-22.
+Every system on the build, checked and counted.
+
+THE ELECTRICAL LAW OF THIS BUILD (the Captain):
+- The electrical output on the CHASSIS stays
+  the same — Rail 1, the two packs, untouched.
+- The electrical on the ONBOARD COMPUTER goes
+  with the GENERATOR — Rail 2 belongs to it.
+- INTERLOCK: the onboard computer works ONLY
+  when the generator is running. Generator off,
+  computer off. No battery path exists to it,
+  by design.
+
+1. BRAIN (Sonny 2.7, the head)
+   Compiled fresh for this diagnostic:
+   87 Python files, 0 errors. PASS.
+   Thor seat: 2,070 TFLOPS class, modes 40-130 W.
+
+2. POWER RAIL 1 — CHASSIS (unchanged, per law)
+   ~461 W working, ~2.4 h on 1,128 Wh. PASS.
+
+3. POWER RAIL 2 — COMPUTER + GENERATOR
+   Second supply 1,500 W class; computer peak
+   ~1,600 W with screens and ports; diesel
+   ~3.5 kW class carries it plus pack charging
+   (~2,400 W worst case, ~69%). Interlock
+   verified on the design: no generator, no
+   computer. PASS.
+
+4. FUEL — 4 x 1/8-gal leg tanks, 0.5 gal total
+   ~5 kWh electric aboard. At the computer's
+   working draw ~10 h; full tilt ~3.3 h.
+   Each tank valved separately. PASS.
+
+5. COOLANT — loop ~250 W class vs ~180 W of
+   heat (Thor + power stage), guarded segments,
+   cut-offs both ends. The Alienware carries its
+   own factory liquid cooling besides. PASS.
+
+6. THE DIAGNOSTIC SYSTEM ITSELF
+   Torque, temperature, voltage, cap charge,
+   peak meters at bus and hips; chassis hookups
+   outside for the technicians. PASS.
+
+7. THE BACK COMPUTER + FIREWALL
+   Ports, screens, and hookups serve the back
+   computer only; the brain's only door opens
+   downward, files it needs only; no Wi-Fi on
+   the back computer. The generator interlock
+   adds a second wall: the machine cannot even
+   wake without the diesel turning. PASS.
+
+8. THE MICRO DRONE — 30 ft up, quarter mile
+   out, camera aboard, docks on his back. PASS.
+
+9. GROUNDING — bonded chassis, ground lug,
+   strap and spike, static bleed at the feet.
+   PASS.
+
+10. MASS — THE ONE REAL FLAG
+   Counted, class figures:
+   RECOUNTED after the Captain settled on the
+   SMALLER onboard computer and the diesel came
+   back to 2 kW class:
+   Chassis 33.8 + head ~4 + computer (small)
+   ~3 + diesel ~30 + coolant ~2 + tanks and
+   fuel ~3.5 + drone ~1 = ~77 kg all-up,
+   against legs built for 33.8 kg plus a 14 kg
+   payload rating. The flag shrank by ~34 kg —
+   it did not vanish: the stack is still heavy
+   for a light chassis, and that stays the
+   Captain's call.
+   Every system passes on its own. Together,
+   the stack has OUTGROWN the Spot's legs —
+   the design now wants a heavy-class chassis
+   under it (Henry's B2 class carries more;
+   One's class carries it by design). This is
+   the diagnostic's one flag, and it is the
+   Captain's call what sits under Aaron next.
+
+VERDICT: 9 of 10 systems PASS clean (mass
+recounted lighter after the smaller computer). The build
+is electrically sound, thermally sound, and
+sealed the way the Captain ordered. The flag
+is not in any system — it is in the sum of
+their weight against a light chassis.

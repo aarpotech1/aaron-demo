@@ -1,0 +1,62 @@
+AARON — REPLACEMENT PARTS: THE BEST EQUIPMENT
+Researched 2026-12-22. Prices are current list
+class, checked against the sellers' pages.
+NOTHING BOUGHT — paper designations.
+
+1. THE BIGGER CPU — for the head
+   PICK: NVIDIA Jetson AGX Thor (T5000 module)
+   - 2,070 FP4 TFLOPS of AI compute (Blackwell GPU)
+   - 128 GB LPDDR5X memory, 273 GB/s
+   - 14-core Arm Neoverse CPU
+   - Power: 40-130 W by mode — she picks her mode
+   - Module ~$4,999 (volume list); the developer
+     kit with carrier board is $5,499 list
+   Against what he had: the factory-class compute
+   (Xavier class, ~21 TOPS) and the AGX Orin
+   (275 TOPS, 64 GB, 15-60 W, kit $3,499). Thor is
+   roughly 7.5x the Orin. It is the biggest brain
+   that fits in a head.
+   THE TAX, COUNTED: at a mid 70 W mode the head
+   draw rises from ~30 W to ~70 W class; total
+   ~456 W; runtime ~2.4 h on the two packs. At
+   full 130 W: ~2.2 h. At 40 W eco: ~2.6 h. The
+   bigger brain costs minutes, not hours — the
+   packs pay for it.
+   ENDURANCE VARIANT: the T4000 module (1,200
+   TFLOPS, 64 GB, 40-70 W, ~$2,999) when runtime
+   matters more than peak thought.
+
+2. THE WIRING — full replacement class
+   PICK: igus chainflex CFROBOT torsion cables
+   throughout, in a triflex R dress pack.
+   - Built for robots: +/-180 degrees of twist
+     per metre, tested past 3 million torsion
+     cycles, PUR jacket (oil, coolant, abrasion)
+   - Shielded runs for the diagnostic and data
+     lines, so motor noise never talks over
+     her meters
+   - The dress pack guides and protects every
+     run across the moving joints — no chafe,
+     no snag, no duct-tape fixes
+   This is the wiring class that survives a
+   machine whose whole body moves all day.
+
+3. HYDRAULICS — THE STRAIGHT ANSWER
+   There are none. Spot is ALL-ELECTRIC: brushless
+   motors and gearboxes at every joint, no pumps,
+   no fluid, no lines to upgrade. Nothing to
+   replace because nothing hydraulic exists on
+   him. The honest equivalent of "better
+   hydraulics" on this unit is what is specced
+   above: better wiring feeding the electric
+   joints, and the generator-joint overlay. Any
+   seller offering a hydraulic upgrade for a
+   Spot is selling fiction.
+
+4. WHAT STAYS FACTORY
+   His actuators and gearboxes are sealed Boston
+   Dynamics units — no aftermarket replacement
+   exists, and opening them is their warranty's
+   business, not ours. The best equipment goes
+   where equipment can actually go: the brain,
+   the wiring, the packs, the ports.

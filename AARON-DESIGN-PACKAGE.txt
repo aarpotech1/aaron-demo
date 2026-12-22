@@ -1,0 +1,172 @@
+============================================================
+AARON — DESIGN PACKAGE
+OUR ON-SITE DATA RECOVERY UNIT
+AARPOTECH design overlay on the Boston Dynamics
+Spot chassis. Paper build. Nothing bought.
+Assembled 2026-12-22 at the Captain's order.
+============================================================
+
+THE DESIGN IN ONE BREATH
+His head off, Sonny 2.7 on as his head (Jetson
+AGX Thor seat). Two swappable side packs plus a
+1,500 Wh belly battery (~2,628 Wh, ~5.7 h).
+A separate technicians' computer behind her
+firewall — no Wi-Fi, generator-interlocked,
+fed her knowledge by hand-down and her updates
+by the Update Road. A ~2 kW micro diesel for
+service power, fed by four 1/8-gallon leg
+tanks. Six dumb solar panels, one to each
+battery, all metered by the brain. The Half
+Rule runs his charging; the Last-Resort Rule
+keeps him alive and calls for help. A micro
+drone for eyes. Groundable. Navy, white, brass.
+
+---------------- THE STATS ----------------
+Chassis ............ Spot, 33.8 kg, 12 DoF
+All-up mass ........ ~88 kg class (counted)
+Top speed .......... 1.6 m/s (factory)
+Brain .............. Sonny 2.7, 87 Python
+                     files, compiles 0 errors
+CPU seat ........... Jetson AGX Thor class
+                     (40-130 W by mode)
+Rail 1 ............. ~2,628 Wh aboard,
+                     ~461 W working draw,
+                     ~5.7 h runtime
+Rail 2 ............. 400 W class supply,
+                     technicians' computer
+                     only, generator-interlocked
+Diesel ............. ~2 kW class micro genset
+Fuel ............... 4 x 1/8 gal leg tanks,
+                     0.5 gal = ~5 kWh electric
+Solar .............. 6 dumb panels, ~80 W peak,
+                     one to each battery +
+                     phone-charger panel
+Charging law ....... Half Rule: last pack at
+                     50% -> diesel charges all
+                     to optimal, then sleeps
+Survival law ....... Last-Resort Rule: at the
+                     floor she starts the diesel
+                     at trickle, CMOS first, and
+                     signals for help
+Drone .............. micro, 30 ft up,
+                     quarter mile out
+Coolant ............ guarded liquid loop,
+                     ~250 W class, cut-offs at
+                     both ends of every segment
+Attributes ......... 28, on AARON-ATTRIBUTES.txt
+
+---------------- THE PRICE ----------------
+ESTIMATE — class figures, counted 2026-12-22.
+Nothing bought; the Captain's cost-privacy
+rule keeps this in his private papers only.
+  Spot base unit ............ ~$75,000 class
+    (sales-team priced; configured units
+     run $100K+ — the base figure is the
+     historical class, not a quote)
+  Thor module ................ ~$5,000
+  Head unit build ............ ~$4,000 class
+  2 swappable packs .......... ~$6,000 class
+  Belly battery 1,500 Wh ..... ~$3,500 class
+  Micro diesel ~2 kW ......... ~$4,500 class
+  Second supply + chainflex .. ~$800 class
+  Coolant loop ............... ~$1,200 class
+  Solar (6 + phone panel) .... ~$600 class
+  Leg tanks + fuel plumbing .. ~$800 class
+  Micro drone ................ ~$1,000 class
+  Technicians' computer ...... ~$2,000 class
+  Joint/meter/diagnostic
+    overlay fitting .......... ~$5,500 class
+  Grounding, ports, misc ..... ~$600 class
+  ----------------------------------------
+  HARDWARE TOTAL ............. ~$110,000 class
+  THE BRAIN: not priced. Sonny is not for
+  sale — she is the house's own, riding as
+  his head the way she rides in One.
+  Build labor is the buyer's/builder's, as
+  with the HC 100: sold as design and package.
+
+---------------- THE FLAWS ----------------
+Counted plain, before any compile:
+1. MASS — THE STANDING FLAG. ~88 kg all-up
+   against a 20.43 kg factory payload rating.
+   Doctrine (sit to work, crawl under load)
+   stretches the envelope; it does not repeal
+   the arithmetic. This is the build's #1 flaw
+   and it stays on the sheet.
+2. DIESEL ON A SEALED ELECTRIC PLATFORM.
+   Exhaust, heat, noise and fuel aboard a
+   machine Boston Dynamics built battery-only.
+   Their terms: heavy modification ends their
+   warranty and support, and they can decline
+   the unit. The overlay is ours to carry.
+3. FUEL IN MOVING LEGS. Lines flex every
+   stride; a tank can puncture. Per-tank
+   valves cap the loss at an eighth of a
+   gallon — the risk is managed, not gone.
+4. SOLAR IS A TRICKLE. ~80 W peak against a
+   ~461 W working draw. It keeps him alive
+   and topped; it will never run him. Anyone
+   selling it as more is lying.
+5. THE HEAD SWAP IS PAPER. Boston Dynamics
+   sells no headless Spot. The real build
+   needs a custom neck mount and power/data
+   integration inside the payload rails'
+   class (~150 W per port) — the Thor's mid
+   mode fits; its 130 W top mode is tight.
+6. COOLANT ON A WALKER. A liquid loop on a
+   vibrating, stepping machine is leak points
+   that did not exist. Guarded cut-offs seal
+   a blowout — the points still exist.
+7. GENERATOR JOINTS ARE AN OVERLAY. Spot's
+   actuators are sealed; the micro-generator
+   joints cannot be retrofitted into them
+   without Boston Dynamics. On paper they
+   ride; in metal they wait on a builder.
+8. THE INTERLOCK'S PRICE. Generator off,
+   technicians' computer off — by design.
+   It means no quick battery-powered look at
+   the back computer, ever. Security bought
+   with convenience, knowingly.
+9. PANELS GET DIRTY. Dust and shade cut the
+   trickle; a filthy blanket in a dark plant
+   gives near nothing. The Last-Resort Rule
+   is the answer, and it burns fuel.
+10. THE PRICE IS AN ESTIMATE. Spot is
+    sales-team gated; several figures are
+    class figures. The true total is known
+    only when a builder prices the overlay.
+
+VERDICT: a sound design with one big flag
+(mass), two paper-only pieces (head, joints),
+and a power system with more honest ways to
+stay alive than any unit in the line. The
+flaws are named so the compile that follows
+is an honest one.
+
+ADDENDUM — THE CAPTAIN'S ANSWER (2026-12-22):
+flaws 1, 5 and 7 die by his order — Aaron
+moves onto OUR OWN ROLLING CHASSIS: the legs
+kept whole, a drivable wheel at the end of
+every leg, the frame sized for the stack from
+the first drawing. New flaws named on the
+chassis sheet (hub weight, soft ground, an
+unproven frame of our own). AARON-OWN-
+CHASSIS.txt carries the design.
+============================================================
+
+---------------- PRICE TAG (2026-12-22) ----
+Recounted for OUR OWN chassis (no factory unit
+to buy): chassis build ~$28,000 class, Thor
+~$5,000, head ~$4,000, packs + belly ~$9,500,
+diesel ~$4,500, coolant ~$1,200, solar ~$600,
+drone ~$1,000, back computer ~$2,000, supplies
+and fitting ~$4,200 — HARDWARE ~$60,000 class.
+PRICE TAG: $64,995 — the design package, buyer
+builds it, per the Captain's pricing doctrine.
+THE DEMO HAS NO BRAIN. All demos have no brain:
+what sells is the design. The FULL VERSION is
+saved private with the brain intact — Sonny is
+not for sale, in any package, ever.
+COMPILE (2026-12-22): the brain in the full
+version compiles 87 Python files, 0 errors,
+and her demo routine runs clean end to end.

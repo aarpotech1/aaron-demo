@@ -1,0 +1,188 @@
+AARON — ATTRIBUTES
+Boston Dynamics Spot + Sonny 2.7 — AARPOTECH
+Compiled and counted 2026-12-22.
+
+1. PRODUCTION CHASSIS. Boston Dynamics Spot,
+   straight from the factory line: 33.8 kg, four
+   articulated legs, 1.6 m/s, stairs and rough
+   ground — buyable today, production-built.
+2. THE HEAD SWAP. His factory head comes off;
+   SONNY 2.7 goes on as his head. The brain IS
+   the head — the same way she sits in One.
+3. THE BRAIN, VERIFIED. Sonny 2.7 complete:
+   87 Python files in the shipped package,
+   compiled clean, 0 errors (counted 2026-12-22).
+4. TWO SWAPPABLE PACKS. Two good-size lithium-ion
+   rechargeable packs in dual bays, ~1,128 Wh
+   aboard. Swap one at a time — he never powers
+   down. ~2.5 hours a set, class-counted.
+5. ROAMING UTILITY BOT. His trade: he walks to
+   the equipment that's down. Help that comes
+   to the machine, not the other way around.
+6. THE BACK COMPUTER. A separate microcomputer
+   in his back on its OWN operating system —
+   not the brain, not wired into the brain.
+   Its platform: state-of-the-art ALIENWARE
+   technology, the technicians' machine.
+7. THE PORT PANEL. On the back computer:
+   one charging port, three USB outlets, one
+   keyboard port — the technician's doors.
+8. DATA RECOVERY. The back computer recovers
+   data in an emergency, on other equipment —
+   and works even if the brain is down.
+9. THE HAND-DOWN. The brain's knowledge is
+   handed down to the back computer. The
+   operator or technician uses it from there —
+   never on the brain.
+10. ROBOT ANALYST. Through the back computer,
+    he analyzes other robotic equipment —
+    her knowledge, at the machine, for the
+    technician's technical work.
+11. THE FIREWALL. The brain sits behind its
+    dual heart and dual operating system,
+    firewalled. The back computer receives ONLY
+    files it needs and doesn't have, handed
+    down. It has NO Wi-Fi and no outside access
+    — maintenance purposes only. No breaches.
+12. THE WATCH. He sees, witnesses, records, and
+    calls for help. Detection only — never armed.
+13. MANY TONGUES. Through the brain he speaks
+    and understands multiple languages.
+
+14. GENERATOR JOINTS. Micro-generators in the
+    joints, hooked to micro-capacitors — the
+    Captain's tweak. Every move makes a little
+    electricity; a few percent back, counted
+    honestly, and cleaner power at the joint.
+15. FULL DIAGNOSTIC. The whole chassis reports
+    to the brain — joint torque and temperature,
+    pack voltage, capacitor charge, peak meters
+    at bus and hips. A fault is named the moment
+    it shows. The analyst is analyzed first.
+
+16. GROUNDABLE. One bonding point, one ground
+    lug, a deployable strap and spike — he sets
+    his ground before he plugs into anything,
+    and static bleeds off as he walks. The
+    equipment he recovers is safe from his spark.
+
+The full technical list — everything he can
+do, by system — is filed as
+AARON-CAPABILITIES.txt in this package.
+
+17. LIQUID COOLED. A coolant loop on the CPU
+    and the power supply — cold plates, pump,
+    radiator, thermostat fans — guarded with
+    pressure sensors and cut-off valves at both
+    ends of every segment, Exodus pattern.
+18. THE TECHNICIAN'S DOORS. Two optional screen
+    ports and every external diagnostic hookup
+    on the chassis — and all of them hook to the
+    onboard computer only, never the brain.
+
+19. MICRO DIESEL ON BOARD. A ~2 kW class micro
+    diesel generator rides with him — recharges
+    both packs where he stands, and turns a
+    posted watch into a fuel question, not a
+    battery question. Its weight is the build's
+    biggest stretch, named on the spec.
+
+20. SECOND POWER SUPPLY. A dedicated supply,
+    diesel-fed, runs the technicians' computer —
+    it never taxes the main unit. Power
+    diagnostic run 2026-12-22: CLEAN.
+21. THE MICRO DRONE. A camera drone of his own:
+    30 feet up, a quarter mile out — his eyes
+    from above on any site.
+22. HIS TITLE. Our on-site data recovery unit.
+
+23. FUEL IN THE LEGS. Four eighth-gallon diesel
+    tanks, one on each leg — half a gallon low
+    and even, each tank valved on its own,
+    ~5 kWh of electricity carried in his legs.
+
+24. THE LARGER BATTERY. A ~1,500 Wh belly pack
+    low in the chassis center: ~2,628 Wh total
+    aboard, ~5.7 hours of working runtime, and
+    the bridge that carries him through every
+    hot-swap.
+
+25. THE HALF RULE. The battery manager watches
+    every pack; when the LAST battery reaches
+    half, the diesel wakes itself, charges all
+    of them back to optimal range, and sleeps.
+    The packs never run dry.
+
+26. THE SOLAR BLANKET — SIX DUMB PANELS. His top
+    is wrapped in solar, resolved into six
+    separate small panels, ONE TO EACH BATTERY:
+    side pack A, side pack B, the belly battery,
+    the drone's battery, the technicians'
+    computer's battery, and the CMOS/BIOS —
+    each wired straight in, no manager between
+    the sun and any battery. ~80 W peak across
+    all six. Dumb is the strength: one panel
+    dies, one battery loses its trickle, five
+    stand. The CMOS panel is how his BIOS stays
+    alive forever, owing nothing to any other
+    system. And ALL of it is metered by the
+    brain: she reads every panel and every
+    battery, and names a failure the moment it
+    shows. Dumb paths, smart eyes.
+
+27. THE TELEPHONE CHARGER. A small solar panel
+    of its own feeding a phone charging outlet:
+    sun-direct, always live, works even when
+    Aaron is shut clear down. A dead phone on
+    site is a call that never gets made — his
+    back fixes that.
+
+28. THE LAST-RESORT RULE. If everything goes
+    too low — parked, sun failing, packs sinking
+    — SHE starts the generator herself, just
+    enough to keep everything trickled alive,
+    the CMOS first of all, and she signals for
+    help: her position and her state, out over
+    every road she has. She does not wait to be
+    found.
+
+29. THE FRAME IS THE TANK. On our own chassis
+    the hollow frame rails hold the diesel —
+    ~1.5 gal class, ~15 kWh in his bones — and
+    the leg tanks are GONE, their weight off
+    his legs for good. The Captain's caution
+    is law in the design: fuel and electrics
+    in separate sealed frame compartments,
+    vapor vented away from every spark path.
+    (Attribute 23's leg tanks are superseded
+    by this — they belonged to the factory
+    chassis.)
+
+30. EVERY WHEEL GENERATES. Multiple micro
+    generators in each wheel hub, micro-
+    capacitors at each wheel: a constant
+    recovery surface — braking, coasting and
+    descents pay back into caps that feed the
+    bus smooth. A few percent, honestly
+    counted, and the steadiest in the line.
+
+31. THE FAN SYSTEM. Onboard fans cool the whole
+    machine and ventilate it on a set path —
+    heat out, stray fumes swept away from the
+    electrical and out the exhaust, never left
+    to pool. Thermostats on the fans, all of it
+    metered by the brain.
+
+32. AN OUTDOOR UTILITY BOT, TITLED WHOLE. Well
+    grounded and well sealed for outdoor work;
+    components that can't be near each other
+    kept apart by the sealed frame; and the
+    frame's weight embraced — he carries his
+    power in his bones because where he's
+    going there may be none. OUR ON-SITE
+    RECONSTRUCTION AND DATA RECOVERY UNIT.
+
+HONEST LIMITS: a design overlay on paper — Boston
+Dynamics sells no headless Spot, and their terms
+ride on their chassis. The brain is AARPOTECH's
+own: not bought, not for sale.

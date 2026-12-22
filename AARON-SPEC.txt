@@ -1,0 +1,495 @@
+AARON — BOSTON DYNAMICS SPOT, STRAIGHT
+(AARPOTECH lineup designation, reset by the
+Captain 2026-12-22: "Take everything off Aaron —
+just straight Aaron." Paper designation —
+nothing bought.)
+
+Straight factory Spot, exactly as Boston Dynamics
+builds him — with ONE AARPOTECH change, the
+Captain's order (2026-12-22): HIS HEAD COMES OFF,
+AND OUR BRAIN GOES ON AS HIS HEAD. No power
+supplies added, no other add-ons. His own battery
+powers it. The brain: SONNY 2.7 — the same way she
+sits in One, the brain IS the head.
+What he is underneath, is what they ship:
+
+  - 33.8 kg body, four articulated legs
+  - Top speed 1.6 m/s
+  - ~90 minutes per battery, swappable pack
+    (one proprietary pack, one bay)
+  - Payload ~14 kg on his back, factory rails
+  - Factory cameras and senses, factory computer
+  - Bought through Boston Dynamics' sales team
+    (no public list; ~$75K historical base)
+
+He stands in the lineup as himself — the
+production chassis, one change: our brain
+for a head.
+Counted honestly: Boston Dynamics does not sell
+a headless Spot — this is an AARPOTECH design
+overlay on his chassis, on paper, like Henry's
+edits. On the real machine her head unit would
+carry her core on his power, inside his payload
+class.
+
+BATTERY — THE CAPTAIN'S CHANGE (2026-12-22):
+TWO good-size lithium-ion rechargeable packs,
+SWAPPABLE — dual bays. He runs on both; you swap
+one at a time and he never powers down. All
+batteries on this build are swappable — no sealed
+pack, no waiting on a charge. Spares rotate on
+the charger, same doctrine as Henry's
+quick-change units.
+
+THE UTILITY COMPUTER + PORT PANEL (the Captain,
+corrected 2026-12-22): the ports do NOT hook into
+the brain. They hook to a SEPARATE microcomputer
+on board, running its own operating system:
+  - ONE charging port
+  - THREE USB outlets
+  - ONE keyboard port
+Its job: DATA RECOVERY IN AN EMERGENCY, on OTHER
+equipment. Aaron is a ROAMING UTILITY BOT — he
+walks to the machine that's down, plugs in, and
+the utility computer does the recovery work,
+independent of the brain. If the brain is down,
+the utility computer still works. That is why
+they are separate.
+
+THE HAND-DOWN (the Captain, 2026-12-22): the
+brain's knowledge is handed DOWN to the utility
+computer in his back. The operator or technician
+works on THAT computer — never on the brain —
+and uses what she handed down for technical
+purposes, including ANALYZING OTHER ROBOTIC
+EQUIPMENT. The flow is one way: knowledge goes
+down from the brain; the technician's door is
+the back computer only.
+
+THE FIREWALL (the Captain, 2026-12-22): the brain
+sits behind its own security system — the dual
+heart, the dual operating system — firewalled
+off from everything. The back computer's only
+line to her is for ADDITIONAL DATA IT DOESN'T
+HAVE: it downloads and installs ONLY the files
+it needs, handed down through the firewall.
+The onboard computer has NO Wi-Fi access and no
+access of any kind beyond maintenance purposes.
+No road in, no road out — so there are no data
+breaches to the system. The brain is never
+exposed; the technician's computer never touches
+the open air.
+
+GENERATOR JOINTS + FULL DIAGNOSTIC (the Captain,
+2026-12-22):
+  - MICRO-GENERATORS in the joints, hooked to
+    micro-capacitors — the Captain's tweak from
+    Henry and One. Every move makes a little
+    electricity; recovery on braking and lowering,
+    counted honestly at a few percent.
+  - THE FULL DIAGNOSTIC SYSTEM, hooked to the
+    brain: joint torque and temperature, pack
+    voltage and draw, capacitor charge, peak
+    meters on the bus and at the hips. A fault is
+    named to the brain the moment it shows.
+    Fitting for the analyst: the same diagnostic
+    discipline he turns on other robots runs on
+    himself first.
+Counted on this sheet: Spot's legs are sealed
+factory units — the joint work is an AARPOTECH
+overlay on paper, like the head.
+
+GROUNDABLE (the Captain, 2026-12-22): the device
+is built to be grounded.
+  - One bonding point ties the chassis, the head,
+    and the back computer to a single ground
+    reference — one ground lug on the chassis.
+  - A deployable ground strap and spike: when he
+    parks to work, he sets his ground before a
+    cable ever touches another machine.
+  - Static bleeds off through his feet as he
+    walks, so charge never builds on the frame.
+Why it matters for HIS trade: static is the
+silent killer of dead equipment. A grounded
+technician-bot can't spark into the boards he's
+recovering — the machine he's saving is safe
+from him. Same static ground as One carries.
+
+BEST EQUIPMENT (researched 2026-12-22, the
+Captain's order — full sheet in
+AARON-REPLACEMENT-PARTS.txt):
+  - CPU: NVIDIA Jetson AGX Thor (T5000) in the
+    head — 2,070 TFLOPS, 128 GB, 40-130 W by mode.
+  - WIRING: igus chainflex CFROBOT torsion cable
+    throughout, triflex dress pack, shielded runs.
+  - HYDRAULICS: none exist on him — all-electric.
+    Recorded straight on the parts sheet.
+
+COOLANT SYSTEM (the Captain, 2026-12-22): the CPU
+and the power supply get LIQUID COOLING, her
+house pattern scaled to the unit:
+  - Cold plates on the Thor module and on the
+    power supply / DC stage
+  - A compact pump and a body radiator with
+    thermostat fans
+  - Heat counted: Thor up to 130 W at full mode
+    plus ~30-50 W class from the power stage;
+    the loop is sized ~250 W class, so it loafs
+  - GUARDED, like Exodus: pressure sensors on the
+    loop and in-line cut-off valves at BOTH ends
+    of each segment — a leak seals itself and he
+    sits and reports it instead of cooking
+
+SCREEN PORTS + CHASSIS HOOKUPS (the Captain,
+2026-12-22):
+  - TWO optional screen ports — hook another
+    screen up, two of them
+  - ALL external hookups for diagnostic are on
+    the chassis: the diagnostic port, service
+    hookups, test points, brought outside
+  - AND THEY HOOK TO THE ONBOARD COMPUTER ONLY —
+    the technician's machine. The screens and the
+    hookups serve the back computer. The brain
+    stays sealed behind her firewall; nothing
+    external plugs into her. That's all that gets
+    hooked to that.
+
+THE ONBOARD COMPUTER'S PLATFORM (the Captain,
+2026-12-22): the technicians' onboard computer
+runs STATE-OF-THE-ART ALIENWARE TECHNOLOGY —
+Alienware-class hardware and its command
+software as the operating platform for the
+compute. (Plain fact for the sheet: Alienware is
+Dell's high-end line; her house already runs
+Alienware Aurora-class fans. The designation is
+the Captain's: the back computer is the
+Alienware machine, the brain is ours.)
+
+ONBOARD MICRO DIESEL GENERATOR (the Captain,
+2026-12-22): he has to have one — a micro diesel
+genset ON BOARD, ~3.5 kW class (stepped up 2026-12-22 when the onboard computer was sized honestly), the range extender.
+  - Its job: recharge both packs where he stands.
+    Parked, it refills ~1,128 Wh in under an hour;
+    posted on watch, it trickles and he stays out
+    as long as the fuel lasts (a 5 L tank is
+    ~10-15 kWh of electricity, class-counted —
+    days of watch duty).
+  - Walking stays pack work; the diesel is his
+    anchor power, like the plant's inlet at home.
+  - THE TAX, PLAIN: a micro diesel with fuel runs
+    ~30 kg class. That is over his factory payload
+    line, so on this build it rides integrated low
+    in the chassis as part of the machine — the
+    build's biggest stretch, named as such. Diesel
+    doctrine is the Captain's: nothing outruns it,
+    and it ain't stopping.
+
+POWER ARCHITECTURE — THE CAPTAIN'S REDESIGN
+(2026-12-22): the technicians' onboard computer
+taxes a main power supply, so it does not ride
+the main one. The DIESEL runs the extra operating
+system and computer, through a SECOND POWER
+SUPPLY added to the main unit, dedicated to the
+onboard computer for the technicians. Rail 1
+(packs) = robot + brain. Rail 2 (diesel + second
+supply) = the technicians' machine alone.
+Complete power diagnostic run and filed:
+AARON-POWER-DIAGNOSTIC.txt — verdict CLEAN.
+
+THE MICRO DRONE (the Captain, 2026-12-22): a
+micro drone with a camera rides with him —
+30 FEET up, out to a QUARTER MILE. His eyes from
+above on a site: find the equipment, read the
+rooftop unit, scout the yard, then come home.
+
+HIS TITLE (the Captain, 2026-12-22): Aaron is
+OUR ON-SITE DATA RECOVERY UNIT.
+
+THE FUEL — FOUR EIGHTH-GALLON TANKS (the Captain,
+2026-12-22): four tanks of an eighth of a gallon
+each, ONE ON EACH LEG. Half a gallon total,
+carried low and even — a quarter of his fuel on
+every corner, so he never lists. Counted:
+  - Fuel: 4 x 0.125 gal = 0.5 gal (~1.9 L,
+    ~1.6 kg of diesel); tanks ~0.4 kg class each
+    — about 3-3.5 kg all-in, ~0.85 kg a leg
+  - Energy: ~5 kWh of electricity in his legs,
+    class-counted — four-plus full recharges of
+    both packs, or a long watch at low draw
+  - Each tank valves off on its own: a punctured
+    tank costs him an eighth, never the whole
+  - Fuel lines run with the wiring, down each
+    leg to the genset in the chassis
+Low weight, even weight, guarded fuel — the same
+doctrine as the batteries on Henry's feet.
+
+THE COMPUTER IS A LOT BIGGER (the Captain's
+correction, 2026-12-22): the onboard computer
+the diesel and second supply run is state-of-
+the-art Alienware class — Area-51 class, a
+1,500 W machine, not the small box first
+specced. Power system resized and re-diagnosed
+(AARON-POWER-DIAGNOSTIC.txt, revised): diesel
+~3.5 kW class, second supply 1,500 W class,
+verdict CLEAN. Plain note on the diagnostic:
+the full tower (34.5 kg, two feet long) does
+not ride his back — the technology rides in
+compact form at the same power class.
+
+THE GENERATOR INTERLOCK (the Captain, 2026-12-22):
+the onboard computer works ONLY when the
+generator is running. Generator off, computer
+off — no battery path to it exists. And the
+electrical law of the build, in his words'
+meaning: the chassis electrical stays the same;
+the onboard computer's electrical goes with the
+generator. Full build diagnostic filed:
+AARON-FULL-DIAGNOSTIC.txt (9 of 10 pass; the one
+flag is total mass against the light chassis).
+
+THE SMALLER ONBOARD COMPUTER (the Captain's
+settlement, 2026-12-22): "We're going to have to
+go with the smaller onboard computer." The small
+machine governs: second supply back to 400 W
+class, diesel back to ~2 kW class, Alienware
+technology running the small computer. Power
+diagnostic revised; total mass recounted at
+~77 kg — the mass flag shrank, honestly noted,
+not erased.
+
+THE LARGER BATTERY (the Captain, 2026-12-22):
+one LARGER battery added — a big belly pack,
+~1,500 Wh class, slid low into the center of
+the chassis between the legs, swappable like
+the others (a two-hand swap; it's the big one).
+  - Rail 1 now carries 1,128 + 1,500 =
+    ~2,628 Wh aboard
+  - Runtime at the working draw (~461 W):
+    ~5.7 hours — better than double
+  - It is also the bridge: during a hot-swap of
+    the side packs, the belly battery carries
+    him, so he truly never powers down
+  - The diesel charges it like the others
+  - Weight ~8 kg class, carried at the lowest,
+    most central point on the machine — the
+    kindest place a battery can ride. Counted
+    honestly: all-up mass rises to ~85 kg class;
+    the trade is the Captain's, range for weight.
+
+THE CHARGING SYSTEM — THE HALF RULE (the
+Captain's design, 2026-12-22): the battery
+manager watches ALL the batteries. The packs
+work in turn; when the LAST battery in line
+gets down to HALF, the diesel kicks on by
+itself and charges every battery back up to
+optimal range, then shuts off and sleeps.
+  - Trigger: last pack at 50% — never lower;
+    the packs never run dry, never wait on a
+    human to notice
+  - Target: optimal range — the top of the
+    healthy band (~90%), the charge lithium
+    lives longest on
+  - Counted: with ~2,628 Wh aboard he works a
+    long shift before the diesel ever wakes;
+    one top-up cycle is ~1,300 Wh of charging,
+    a fraction of the ~5 kWh in his leg tanks
+  - The interlock still holds: while the diesel
+    runs to charge, the technicians' computer
+    MAY run (generator on); generator off,
+    computer off. One rule serves both.
+
+THE SOLAR BLANKET (the Captain, 2026-12-22):
+Aaron's top is WRAPPED in a solar blanket —
+micro panels across the whole top surface,
+charging the batteries through the same
+battery manager as everything else.
+  - Counted honestly: his top is about half a
+    square metre — ~80 W peak in full sun,
+    ~0.3-0.5 kWh across a good sunny day parked
+  - It is a TRICKLE, not a motor: it will never
+    run his 461 W working draw, and the sheet
+    will not pretend otherwise
+  - What it does: tops the packs while he sits
+    in the sun, stretches the time between
+    diesel wakes under the Half Rule, and keeps
+    a parked Aaron alive indefinitely on watch
+    loads in good weather
+  - Flexible blanket construction, ~2-3 kg,
+    riding where weight costs him least — flat
+    on top, nothing swinging
+  - Three ways in, one manager: packs, diesel,
+    sun — the Half Rule arbitrates them all
+
+THE BIOS STAYS ALIVE (the Captain, 2026-12-22):
+the solar blanket's first duty is the smallest
+one — a maintainer trickle that keeps his BIOS
+and CMOS battery charged, always. He can sit in
+a dark corner for a year and wake up knowing
+his settings, his clock, and himself. A machine
+whose memory never starves at the root.
+
+THE TELEPHONE CHARGER PANEL (the Captain,
+2026-12-22): a SMALL solar panel of its own,
+dedicated to a telephone charger — a USB
+charging outlet that runs straight off its
+little panel. ~10-20 W class: a phone fills in
+a couple of hours of sun. It answers to no
+switch and no battery: Aaron can be shut clear
+down, asleep, and a man on site can still plug
+his phone into the sun on Aaron's back and get
+his call out. The smallest panel on him, and
+maybe the kindest.
+
+SIX DUMB PANELS — ONE TO EACH BATTERY (the
+Captain's correction, 2026-12-22): "I put about
+six of them on that unit. Not to phone chargers
+but to the batteries. One to each battery."
+The blanket resolves into SIX separate small
+panels, each wired straight to ONE battery —
+dumb panels: no manager, no smarts, just sun
+into a battery, each on its own.
+  1. Side pack A      4. The drone's battery
+  2. Side pack B      5. The technicians'
+  3. The belly battery   computer's battery
+  6. The CMOS/BIOS battery — its own panel,
+     which is how its trickle never depends
+     on anything else working
+  - Same total cloth, same honest count:
+    ~80 W peak across all six, ~13 W each
+  - Dumb is the strength: a panel dies, ONE
+    battery loses its trickle and five stand;
+    nothing smart sits between the sun and
+    any battery to fail
+  - (The telephone charger keeps its own
+    separate little panel from the Captain's
+    earlier order — the six are for batteries,
+    not phones, exactly as he said.)
+
+ALL METERED BY THE BRAIN (the Captain,
+2026-12-22): the panels are dumb, the metering
+is not. Every panel's output and every battery's
+state is METERED BY THE BRAIN — her diagnostic
+reads all six panels and all six batteries
+continuously. She does not throttle the trickle;
+she WATCHES it. A dead panel, a sagging battery,
+a charge that stops — she knows the moment it
+happens and names it. Dumb paths, smart eyes:
+nothing between the sun and the batteries that
+can fail, and nothing about them she cannot see.
+
+THE LAST-RESORT RULE (the Captain, 2026-12-22):
+below the Half Rule sits the floor. If
+EVERYTHING goes too low — parked, not going
+anywhere, sun failing, the packs sinking toward
+dead — SHE turns on the generator herself.
+Just enough to keep everything trickled alive.
+Above all, the CMOS: "just to keep that sea
+moss alive." And she SIGNALS FOR HELP — her
+position and her state, out over every road she
+has, to the Captain and the base.
+  - The Half Rule is the working cycle; this is
+    survival: trickle duty, the minimum burn
+    that keeps the machine's memory and mind
+    from starving
+  - The CMOS is named first in the floor's
+    budget — a robot that forgets itself has
+    lost more than a charge
+  - The help signal is HERS to send, from the
+    brain's side; she does not wait to be found
+  - Counted: trickle-alive is a few tens of
+    watts — the leg tanks carry that for days
+    while the signal repeats
+
+WHY THE MICRO GENERATOR IS ON THIS UNIT (the
+Captain, 2026-12-22): SERVICE POWER. When Aaron
+works on ANOTHER computer, he may have to
+charge that computer's battery — a dead machine
+cannot power its own rescue. The generator is
+the field power station he carries to the
+patient: high energy on tap for charging other
+computers' batteries and powering dead
+equipment while its data is recovered. His own
+charging (the Half Rule, the Last-Resort Rule)
+rides the same plant — but the generator's
+reason for being on a data recovery unit is
+the OTHER machine.
+  - Counted: a laptop-class battery charge is
+    ~60-90 W; the ~2 kW genset carries the
+    technicians' computer AND a patient charge
+    at once without breathing hard
+  - A recovery bot that arrives with no power
+    is a witness, not a rescuer — Aaron arrives
+    with a power plant
+
+THE UPDATE ROAD (the Captain, 2026-12-22):
+the brain and the onboard computer talk BACK
+AND FORTH — and there is no data breach.
+  1. The onboard computer tells the brain what
+     updates it needs
+  2. The BRAIN downloads them — she is the only
+     one facing outward; the onboard computer
+     still has no Wi-Fi and no road out
+  3. The brain hands the files DOWN to the
+     onboard computer
+  4. The onboard computer installs them into
+     the OTHER operating system — the patient
+     machine being serviced
+Requests travel up. Files travel down. Patient
+data never travels at all: the patient machine
+never touches the internet, the onboard computer
+never touches the internet, and nothing about
+the patient rides up the line — only a shopping
+list of updates does. That is why there is no
+data breach: the chain has exactly one door to
+the world, and the brain is standing in it.
+(This refines the earlier hand-down section:
+the conversation is two-way; the DATA flow
+stays one-way, down.)
+
+OUR OWN ROLLING CHASSIS (the Captain, 2026-12-22):
+Aaron moves off the factory chassis onto OUR
+OWN rolling chassis, built on these specs: the
+legs kept whole, a DRIVABLE WHEEL at the end of
+every leg. Rolls on the flat, steps over what
+wheels can't. The frame is sized for the stack
+from the first drawing — the mass flaw, the
+head-swap paper, and the sealed-actuator problem
+all die on our own drawing board. Full sheet:
+AARON-OWN-CHASSIS.txt. Aaron is ours.
+
+WHAT HE IS, IN THE CAPTAIN'S WORDS (2026-12-22):
+an OUTDOOR utility bot. "It's going to be a lot
+of grounded good. And seal it good. Some
+components can't be near others." — the ground
+kit and the sealed compartments are outdoor law,
+not options: weather, wet ground, and stray
+current are his working conditions.
+And the frame's extra weight is WANTED: "that
+frame, we need that extra weight, because we
+might not have power where we're going." The
+heavy frame is a power plant in the shape of a
+skeleton — fuel in the rails, batteries in the
+belly — because the sites he serves have no
+power to give him. He doesn't find power on
+site. He IS the power on site.
+HIS TITLE, COMPLETED BY THE CAPTAIN: OUR
+ON-SITE RECONSTRUCTION AND DATA RECOVERY UNIT —
+reconstruction, because he doesn't just pull
+data off dead machines: powered by his own
+plant, behind his own firewall, he puts their
+systems back together — updates installed,
+batteries charged, machines rebuilt where
+they fell.
+
+THE STRANDED DOCTRINE (the Captain, 2026-12-22):
+"You never know — there could be a crash in
+space on a rogue planet and this might save an
+astronaut's life... saved their life in the
+desert." That is what the power plant, the
+phone charger, the Half Rule and the Last-Resort
+Rule are FOR: the stranded. A machine that
+carries its own power, keeps its own memory
+alive, charges a dead phone, and calls for help
+is a machine built for the worst day of
+somebody's life — in a desert, on a roadside,
+or on a world with no name yet.

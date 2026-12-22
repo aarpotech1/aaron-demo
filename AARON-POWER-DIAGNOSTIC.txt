@@ -1,0 +1,73 @@
+AARON — COMPLETE POWER DIAGNOSTIC (REVISED)
+Revised 2026-12-22. History on this sheet: the
+computer was first specced small, then sized up
+to Alienware Area-51 class (1,500 W) at the
+Captain's word — then the Captain settled it:
+"we're going to have to go with the smaller
+onboard computer." The SMALL computer governs.
+Alienware technology still runs it — in the
+smaller machine, not the tower.
+
+RAIL 1 — THE MAIN UNIT (two swappable packs
+PLUS the larger belly battery: ~2,628 Wh
+aboard; the chassis electrical law stands —
+the packs were the chassis's own, the belly
+battery joins their rail and no other)
+  Legs + chassis (factory average) ... ~376 W
+  The head — Thor, mid mode ..........  ~70 W
+  Full diagnostic system .............   ~5 W
+  Coolant pump + fans share .......... ~10 W
+  TOTAL, working ..................... ~461 W
+  Runtime: 2,628 / 461 = ~5.7 hours.
+  The belly battery also bridges every
+  hot-swap: he never powers down. Rail healthy.
+
+RAIL 2 — THE TECHNICIANS' COMPUTER (SECOND
+power supply, 400 W class, fed by the diesel)
+  Onboard computer, working .......... ~150 W
+  Two screens, when hooked ...........  ~50 W
+  USB outlets, fully loaded ..........  ~45 W
+  Keyboard + misc ....................   ~5 W
+  PEAK TOTAL ......................... ~250-300 W
+  The 400 W unit runs ~75% at the peak —
+  headroom to spare, and not one watt of it
+  touches Rail 1.
+
+THE DIESEL — BACK TO ~2 kW CLASS
+(the 3.5 kW step-up existed only for the big
+computer; with the small one, it retires)
+  Rail 2 at peak ..................... ~300 W
+  Recharging the main packs .......... ~500-800 W
+  Combined, worst case ............... ~1,100 W
+  That is ~55% of the 2 kW genset — it loafs
+  with both jobs running.
+
+FUEL — THE LEG TANKS AT THE SMALL DRAWS
+  Aboard: 0.5 gal = ~5 kWh of electricity
+  Computer working (~150-300 W): the tanks
+  carry it for a full site day and more —
+  16 to 30 hours of computer time, class
+  counted, before the diesel even notices.
+
+THE CHARGING SYSTEM — THE HALF RULE
+  The manager rotates the packs in turn.
+  When the LAST pack reaches 50%, the diesel
+  auto-starts and charges ALL packs to the
+  optimal band (~90%), then shuts off.
+  Top-up energy per cycle: ~1,300 Wh class —
+  the leg tanks (~5 kWh) cover several cycles.
+  While it charges, Rail 2 may run (generator
+  on); the interlock is untouched.
+
+THE LAST-RESORT RULE
+  Below the Half Rule sits the floor: if the
+  whole plant sinks too low while parked, the
+  brain starts the diesel herself at trickle
+  duty — tens of watts, CMOS first — and sends
+  a help signal with position and state. The
+  leg tanks carry trickle-alive for days.
+
+VERDICT: CLEAN. The main unit never feels the
+technicians' machine; the diesel and the second
+supply are sized to the smaller computer the
+Captain settled on.

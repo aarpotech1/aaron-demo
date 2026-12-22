@@ -1,0 +1,76 @@
+AARON — LEG STUDY: HIS LEGS AS THEY STAND
+Studied at the Captain's order, 2026-12-22,
+against Boston Dynamics' current published
+specifications. Improvements proposed at the
+end — proposed, not applied; the Captain adopts.
+
+THE LEGS AS THEY STAND (factory Spot)
+- 12 degrees of freedom: 3 motors per leg —
+  two at the hip (swing + spread), one knee
+- Sealed custom electric actuators; no
+  hydraulics anywhere (confirmed again here)
+- The real strength is CONTROL: a predictive
+  loop reacting in under a millisecond,
+  simulating the next steps every cycle —
+  "always falling, always catching"
+- Trot gait: diagonal leg pairs; self-rights
+  after a fall without help
+- Body height adjusts 520-700 mm — built-in
+  posture control
+- Slopes to +/-30 degrees, steps to 300 mm
+- Five stereo camera pairs feed the legs a
+  360-degree picture of the ground
+- CURRENT factory rating (Boston Dynamics'
+  product page today): payload limit 20.43 kg
+  (45 lbs); net mass 32.7 kg with battery.
+  NOTE: this corrects the 14 kg figure in our
+  earlier diagnostic — that was the older SDK
+  document's number. The current page governs.
+
+WHAT THE STUDY FINDS
+The legs' muscles are fixed and sealed — there
+is no stronger Spot leg to buy, and opening the
+actuators is Boston Dynamics' warranty, not an
+upgrade path. Everything improvable about these
+legs is DOCTRINE: how the machine carries,
+stands, and works. That is good news, because
+doctrine is free and it is ours.
+
+PROPOSED IMPROVEMENTS (the Captain's call)
+1. WORK SITTING. His heavy work — the diesel
+   running, the technicians' computer up —
+   happens PARKED. A Spot sits at 191 mm with
+   its legs folded and the load on its belly:
+   zero leg load for the whole job. The legs
+   only carry the stack while travelling.
+2. CRAWL UNDER LOAD. Loaded travel in a crawl
+   gait — three feet down, static stability —
+   never a trot. Slow is not a weakness here;
+   dynamic loads are what break margins.
+3. LOW CRUISE. Travel at the low end of his
+   height range with the load aboard: lower
+   center of gravity, wider margin on slopes
+   and curbs.
+4. BIG FEET. Oversize soft pads — snowshoe
+   class: ground pressure spread, floors
+   protected, grip up on slick plant floors.
+   Cheap, reversible, no seal broken.
+5. MASS BETWEEN THE HIPS. Keep every heavy
+   piece centered between the hip lines (the
+   diesel already rides low-center). Nothing
+   heavy on the ends — the head stays light.
+6. LET THE JOINTS PAY ON HILLS. The generator
+   joints already on this build return more
+   the heavier he is on a descent — the one
+   place his weight works FOR him.
+
+BOTTOM LINE
+Studied honestly: these are excellent legs with
+fixed strength and a brilliant controller. The
+doctrine above stretches their envelope for
+free. It does not repeal arithmetic — Aaron's
+~77 kg stack still stands over the 20.43 kg
+rating on paper, and the study will not pretend
+otherwise. The legs are improved by how he is
+used; the day the Captain wants them stronger,
+that is a chassis conversation, not a leg one.

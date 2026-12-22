@@ -1,0 +1,184 @@
+AARON — OUR OWN ROLLING CHASSIS
+Ordered by the Captain, 2026-12-22: "Build our
+own rolling chassis on these specs... Take the
+legs and just put them on wheels — drivable
+wheels."
+
+THE CHASSIS
+Ours, built to Aaron's specs from the first
+drawing — not an overlay on anybody's machine.
+  - FOUR LEGS, kept whole: 3 joints each, the
+    same articulation as the design always had
+  - A DRIVABLE WHEEL at the end of every leg:
+    hub motor in each wheel, driven, braked,
+    metered. 16 powered axes in total
+  - ROLLS on the flat — plant floors, pavement,
+    halls — at a rolling cruise; STEPS when the
+    ground fights back: curbs, stairs, rubble,
+    cable runs. The legs lift the wheels over
+    what wheels can't climb
+  - Generator joints and micro-capacitors are
+    BUILT IN at our factory, not retrofitted
+    into sealed units — the wheels' braking
+    feeds them too
+  - Frame sized for the stack FROM THE START:
+    designed all-up class ~90-100 kg with
+    margin — the mass flaw dies here, on our
+    drawing board instead of Boston Dynamics'
+  - Everything Aaron already is rides unchanged:
+    the head, the Thor seat, the two rails, the
+    belly battery, the diesel and his leg tanks,
+    the six dumb panels, the drone, the ground
+    kit, the Half Rule and the Last-Resort Rule
+
+THE COUNTED GAINS
+  - Rolling draws a fraction of stepping on
+    flat ground (~150-250 W class rolling vs
+    ~461 W stepping): the same 2,628 Wh that
+    walked ~5.7 hours ROLLS 10+ hours, class
+    counted
+  - Rolling cruise is faster than a stepping
+    cruise — wheels do what wheels do
+  - No factory terms ride on our own frame:
+    no warranty to void, no sealed actuators,
+    no head we are not allowed to remove
+
+THE NEW FLAWS (named, as always)
+  - Wheel-leg machinery is more parts than
+    feet: hub motors are unsprung weight at
+    the worst end of a leg, and they take the
+    shocks the ground hands out
+  - A wheel at the foot is worse than a foot
+    on soft mud and loose rubble — he steps
+    there instead, slower
+  - Our chassis is unproven where Spot's was
+    proven: the controller is ours to tune,
+    and the first falls are ours too
+  - Bigger build than a buy: this is a machine
+    we manufacture, not a machine we order
+
+Aaron stops being an overlay. Aaron is ours.
+
+EVERY WHEEL GENERATES (the Captain, 2026-12-22):
+each wheel carries MULTIPLE micro generators in
+its hub, and micro-capacitors at the wheel to
+hold what they catch. A wheel never stops
+turning while he travels — so unlike a joint,
+which only recovers when it brakes or lowers,
+the wheels present a CONSTANT recovery surface:
+every braking, every coast, every downhill and
+every rough patch pays a little back. The caps
+at each wheel swallow the bursts whole and feed
+the bus smooth. Honest count, unchanged: the
+generation is still drawn from his motion, the
+net win is the braking/coast/descent share —
+a few percent, but the steadiest few percent
+in the whole line, because wheels always turn.
+
+THE PRINCIPLE, NAMED BY THE CAPTAIN
+(2026-12-22): "The generator on a headlight on
+a bicycle." Exactly that — the bottle dynamo
+that rubbed a bicycle tire and lit the lamp
+from nothing but rolling, a hundred years old
+and dead simple. Ours is that idea grown up:
+multiple generators in every hub instead of
+one bottle on one tire. And the capacitors
+answer the old dynamo's one weakness — a
+bicycle light died at every stop sign. His
+caps hold the charge through the stop, so
+Aaron's wheels keep their spark standing still.
+
+THE WHEEL UNIT, AS THE CAPTAIN DESCRIBES IT
+(2026-12-22): "It's like a John Deere — it's
+actually a generator alternator that's hooking
+the electric wheels. As it's turning, the gears
+in it — the micro gears in it — have multiple
+generators in it." So each wheel is an
+ALTERNATOR PACK: the wheel's turning drives a
+train of MICRO GEARS inside the hub, and
+multiple small alternators ride that gear
+train. The gears earn their place honestly:
+a wheel turns slow and an alternator wants
+speed — the micro gears step the wheel's
+turning UP so the alternators spin in their
+happy range while the wheel ambles. Tractor
+thinking, watchmaker size: a John Deere
+alternator's ruggedness, geared into a hub.
+
+THE POWER SUPPLY RIDES THE MAIN FRAME (the
+Captain, 2026-12-22): our power supply mounts
+ON the main frame itself — at the chassis core,
+low and central, bolted to the structure it
+feeds. Every source comes home to it: the
+packs, the belly battery, the diesel, the wheel
+alternators. Every load draws from it. The
+frame is its mount and its heat path, and
+nothing electrical hangs off the ends of the
+machine where a knock could take it.
+
+THE FRAME IS THE TANK (the Captain, 2026-12-22):
+"Since we're making our own frame we could put
+the gas tank in the frame... we could make the
+frame the tank and get rid of the tanks." DONE:
+the hollow frame rails ARE the fuel tank. The
+four leg tanks are GONE — the legs lose that
+swinging weight entirely.
+  - Capacity: the frame holds ~1.5 gal class —
+    roughly 3x the leg tanks, ~15 kWh of
+    electricity in the bones of the machine
+  - The fuel's weight spreads through the whole
+    frame: the lowest, most even distribution
+    a liquid can have
+  - THE CAPTAIN'S OWN CAUTION, KEPT AS LAW:
+    fuel vapors and the electrical must never
+    meet. The supply sits on the frame, so the
+    tank and the electrics live in SEPARATE
+    sealed compartments of the frame, vapor
+    vented away from every spark path, double
+    wall between fuel and the supply. The
+    concern he named is the design constraint
+    that shapes the frame — not a footnote
+
+SEPARATE SEALED COMPARTMENTS (the Captain,
+2026-12-22): "We had to separate seal
+compartments for the power supplies and run
+electrical accordingly." The frame is built in
+sealed worlds:
+  - The FUEL lives in its own sealed frame
+    compartments
+  - The RAIL 1 supply lives in its own sealed
+    compartment
+  - The RAIL 2 supply lives in its own sealed
+    compartment — the two rails never even
+    share air, which suits the firewall between
+    their worlds
+  - The ELECTRICAL RUNS ACCORDINGLY: wiring
+    travels in sealed runs between compartments,
+    through sealed bulkhead pass-throughs —
+    no wire shares a space with fuel vapor,
+    no compartment breathes into another
+A fault in one world stays in that world: a
+leak, a short, a hot supply — sealed off from
+the fuel, sealed off from the other rail.
+
+THE ONBOARD FAN SYSTEM (the Captain, 2026-12-22):
+an onboard fan system keeps everything cool to
+begin with — and does the vapor's job too. The
+fans move air through the frame and the body on
+a set path: fresh air in, heat out, and any
+stray fume in the vent channels is swept along
+and FANNED AWAY — blown clear of the electrical,
+out the exhaust, never left to pool near a
+spark. Cooling and ventilation are one system:
+  - The sealed compartments stay sealed; the
+    fans work the frame's vent channels and
+    body cavities around them
+  - Airflow is directed so vapor travels AWAY
+    from the electrical, always — the path is
+    the design, not an accident
+  - Thermostats on the fans (house doctrine),
+    and the brain meters the whole system like
+    everything else on him: a dead fan is a
+    named fault the moment it stops
+Heat and fumes are both just air in the wrong
+place — the fans put air where it belongs.

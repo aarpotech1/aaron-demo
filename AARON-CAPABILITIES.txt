@@ -1,0 +1,88 @@
+AARON — TECHNICAL CAPABILITIES
+Everything this build can do, listed plain.
+AARPOTECH, 2026-12-22.
+
+MOVEMENT
+- Walk at up to 1.6 m/s on legs, indoors and out
+- Climb and descend stairs
+- Cross rough and moderate terrain, slopes,
+  gravel, snow and mud at human scale
+- Turn in place, sidestep, crouch, stand
+- Right himself and stand back up after a fall
+- Hold a posted watch position for hours
+
+THE BRAIN (Sonny 2.7, as his head)
+- Speak and understand in multiple languages
+- Hold a conversation and answer questions
+- Remember — her own memory, carried with her
+- Reason over what she sees and decide a route
+- Run her security watch: detect, witness,
+  record, and call for help
+- Navigate to a named place or person and report
+- Operate autonomously inside her law: the
+  Captain's word, detection only, never armed
+
+THE UTILITY COMPUTER (his back, own OS —
+state-of-the-art Alienware technology platform,
+the technicians' machine)
+- Recover data from dead or down equipment
+- Read and copy drives and devices over USB
+- Take a keyboard and console into a machine
+  that has no other door left
+- Download and install ONLY the files it needs,
+  handed down from the brain through the firewall
+- Work with no network at all — it has no Wi-Fi
+  and needs none; maintenance access only
+- Keep working when the brain is down
+
+TECHNICIAN WORK
+- Receive the brain's knowledge handed down and
+  put it in the operator's or technician's hands
+  at the machine
+- Analyze other robotic equipment: plug in, read
+  its state, and report what is wrong
+- Serve as the technician's on-site computer —
+  ports, keyboard, and knowledge, where the
+  broken machine is
+
+SELF-KNOWLEDGE
+- Full diagnostic on himself: joint torque and
+  temperature, pack voltage and draw, capacitor
+  charge, peak meters at bus and hips
+- Name a fault to the brain the moment it shows
+- Harvest braking and lowering energy through
+  his generator joints (a few percent, honest)
+- Monitor his own ground: bonded chassis, static
+  bleed while walking, strap and spike when parked
+
+THE MICRO DRONE
+- Launch a camera drone: 30 feet up, a quarter
+  mile out
+- Read a site from above — rooftops, yards,
+  equipment rows — and bring the picture back
+
+POWER HANDLING
+- Run on two swappable lithium-ion packs
+- Hot-swap a pack without powering down
+- Charge through his charging port
+- Run the technicians' computer off its own
+  second power supply, diesel-fed — the main
+  packs never feel it
+- Ground himself before plugging into anything,
+  so the equipment he saves is safe from static
+
+SERVICE POWER (the generator's reason):
+- Charges OTHER computers' batteries in the
+  field — a dead machine cannot power its own
+  rescue, so Aaron brings the power plant
+- Powers patient equipment while its data is
+  recovered; ~2 kW on tap beside the
+  technicians' own computer
+
+THE UPDATE ROAD (no data breach):
+- The onboard computer asks the brain for the
+  updates it needs; the brain downloads them
+  (she alone faces outward) and hands them down
+- The onboard computer installs them into the
+  patient machine's operating system
+- Requests up, files down, patient data nowhere
