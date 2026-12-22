@@ -1,0 +1,80 @@
+AARON — ON-SITE RECONSTRUCTION AND DATA RECOVERY UNIT
+AARPOTECH design package. Buyer builds it.
+
+COMPONENTS
+- Own rolling chassis: frame built in separate
+  sealed compartments; the frame is the fuel
+  tank, ~1.5 gallons of diesel in the rails,
+  sealed away from the electrical
+- Four legs, fully articulated, each ending in
+  a drivable wheel with hub motor
+- Every wheel an alternator pack: micro gears,
+  multiple micro generators, micro-capacitors
+- Generator joints with micro-capacitors
+- Power supply mounted on the main frame;
+  two separate power rails in sealed
+  compartments, electrical run accordingly
+- Two swappable battery packs plus one larger
+  1,500 Wh belly battery: 2,628 Wh aboard
+- Onboard micro diesel generator, ~2 kW class
+- Six solar panels, one to each battery, wired
+  straight; one small solar panel powering a
+  telephone charger outlet
+- Solar maintainer keeps the BIOS/CMOS charged
+- Guarded liquid coolant system for the CPU
+  and power supply, cut-off valves both ends
+  of every segment
+- Onboard fan system: cooling plus fume
+  ventilation, fumes fanned away from the
+  electrical
+- AI head unit: Jetson AGX Thor class seat,
+  camera eyes, LiDAR dome, port panel —
+  1 charging port, 3 USB outlets, 1 keyboard
+  port
+- Technicians' onboard computer (Alienware
+  technology, compact unit, own operating
+  system): two screen ports, full external
+  diagnostic hookups on the chassis, separate
+  400 W power supply
+- Micro drone with camera: 30 feet up,
+  quarter mile out, docked on the unit
+- Grounding kit: bonding point, ground lug,
+  deployable strap and spike, static bleed
+- Full diagnostic system and peak meters,
+  everything metered by the brain
+- AARPOTECH livery: navy, white, brass
+
+CAPABILITIES
+- On-site data recovery from other computers
+  and robotic equipment
+- On-site reconstruction: installs updates and
+  software into the patient machine's own
+  operating system
+- Service power: charges other computers'
+  batteries and powers dead equipment during
+  recovery
+- No data breach: the onboard computer has no
+  Wi-Fi; the brain downloads updates and hands
+  them down; requests up, files down, patient
+  data nowhere
+- The technicians' computer runs only when
+  the generator runs — interlocked by design
+- Rolls on flat ground, steps over curbs and
+  obstacles; rolling runtime 10+ hours class,
+  stepping ~5.7 hours
+- Automatic charging: when the last battery
+  reaches half, the diesel starts and charges
+  all batteries to optimal range, then stops
+- Survival mode: if everything goes too low,
+  the unit starts the generator at trickle,
+  keeps the CMOS alive first, and signals for
+  help with its position
+- Charges a telephone from its own solar
+  panel, even with the unit shut down
+- Outdoor rated practice: grounded and sealed
+  for on-site work where there may be no power
+
+PRICE: $64,995 — design package, buyer builds.
+DEMO EDITION: no brain included. All demos
+have no brain. The full version is private.
+ALL SALES NEGOTIABLE.
